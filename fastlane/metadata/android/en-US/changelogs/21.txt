@@ -1,0 +1,1 @@
+Rebuilt built-in color palette. Minimal Siri Remote-style remote. Connection status no longer repeated on screen.
